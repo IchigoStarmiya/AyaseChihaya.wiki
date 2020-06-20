@@ -8,13 +8,13 @@ The simplest and likely most common use case is when you want to search a theme 
 
 **Example:** `;theme ping pong tada hitori` OR `;theme tada hitori`.
 
-## ;theme showName OR themeName OR showName + themeName OP1
+## ;theme showName OR themeName OR showName + themeName OP1/ED3
 
 This will return the first OP of the show you provide. Same rules as above apply. It will never return the 2nd OP of a show.
 
 **Example:** `;theme shigatsu wa kimi op1` OR `;theme hikaru nara op1`
 
-## ;theme showName OR themeName OR showName + themeName op2v2
+## ;theme showName OR themeName OR showName + themeName OP2v2/EDv3
 
 This is a more granular version of search. If you want to specify the version of the theme you want, you can do that too. All other functionality is the same however you must be careful with getting the correct versions down.
 
